@@ -1,0 +1,7 @@
+kit/
+out/
+out2/
+tools/
+node_modules/
+.DS_Store
+*.log
