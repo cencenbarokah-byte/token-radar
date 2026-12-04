@@ -1,3 +1,6 @@
+[![Token Radar](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![Rank](https://make.fun/badge/token-radar-01/cencenbarokah-byte/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![Reward](https://make.fun/badge/token-radar-01/cencenbarokah-byte/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
 # Token Radar — make.fun bounty entry: "Build the best token launch radar"
 
 A radar for protocols whose token does not exist yet: 200 pre-token protocols
