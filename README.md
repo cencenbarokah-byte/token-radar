@@ -121,3 +121,22 @@ What is still needed to submit (by the entrant, in the kit's CLI):
 ## License
 
 MIT. See `LICENSE`.
+
+## Latest data update (2026-12-19)
+
+After the bounty deadline, the radar was re-run on a fresh DefiLlama snapshot
+for portfolio purposes. The original sealed snapshot (`input/snapshot.json`,
+2026-11-14) is unchanged; the new snapshot is `input/snapshot-latest.json`
+(fetched 2026-12-19 from https://api.llama.fi/protocols, same schema and
+watchlist rules as the kit).
+
+- 676 protocols at or above $5M TVL, 31 on the watchlist
+- Board: 191 rows (31 watchlist + 160 early), total implied ~$2.69B
+- Top of the board: Steakhouse Financial (~$427M implied), Gauntlet
+  (~$244M), Hive Protocol (~$180M)
+
+Run it with:
+
+```sh
+mkdir -p out-latest && MAKEFUN_OUTPUT_DIR=out-latest node main.ts --input input/snapshot-latest.json
+```
